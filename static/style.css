@@ -66,13 +66,48 @@ body {
 } */
 
 .anouther_p {
-  background: linear-gradient(
-    to bottom,
-    rgba(42, 123, 155, 1) 0%,
-    rgba(61, 115, 41, 1) 28%,
-    rgba(219, 200, 26, 1) 100%
-  );
+  background: linear-gradient(to bottom, #ffea00, #e5915c, #121212);
   min-height: 100vh;
   background-attachment: fixed;
   color: #fff;
+}
+
+.welcome_text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: #fff;
+  text-align: center;
+  width: 100%;
+  max-width: 800px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 25px;
+}
+
+.text-main {
+  font-size: 50px;
+  line-height: 1.3;
+}
+
+.cta-btn {
+  display: inline-block;
+  padding: 12px 28px;
+  background-color: #e5915c;
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  line-height: 1.4;
+  border-radius: 8px;
+  transition:
+    background-color 0.3s ease,
+    transform 0.2s ease;
+}
+
+.cta-btn:hover {
+  background-color: #c97643;
+  transform: scale(1.05);
+  color: white;
 }
